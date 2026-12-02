@@ -1,0 +1,9 @@
+
+{
+  "name": "aws-lab13",
+  "deploy": {
+    "install": "echo No dependencies required",
+    "build": "echo Static website ready",
+    "output_directory": "."
+  }
+}
