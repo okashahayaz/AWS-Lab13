@@ -1,0 +1,22 @@
+version: 0.0
+os: linux
+
+files:
+  - source: /
+    destination: /var/www/html
+    overwrite: true
+
+permissions:
+  - object: /var/www/html
+    pattern: "**"
+    owner: nginx
+    group: nginx
+    mode: 644
+    type:
+      - file
+
+hooks:
+  ApplicationStart:
+    - location: scripts/restart_nginx.sh
+      timeout: 300
+      runas: root
