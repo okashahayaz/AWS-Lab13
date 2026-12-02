@@ -4,10 +4,12 @@ frontend:
   phases:
     build:
       commands:
-        - echo "Building static portfolio website"
+        - echo "Static website deployment"
+
   artifacts:
     baseDirectory: .
     files:
       - '**/*'
+
   cache:
     paths: []
