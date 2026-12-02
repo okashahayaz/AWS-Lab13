@@ -1,13 +1,23 @@
-const toggle = document.querySelector(".menu-toggle");
-const links = document.querySelector(".nav-links");
-toggle.addEventListener("click", () => {
-  const isOpen = links.classList.toggle("open");
-  toggle.setAttribute("aria-expanded", String(isOpen));
-});
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
-    links.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", isOpen);
   });
-});
-document.getElementById("year").textContent = new Date().getFullYear();
+
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+const year = document.getElementById("year");
+
+if (year) {
+  year.textContent = new Date().getFullYear();
+}

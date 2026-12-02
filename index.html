@@ -1,82 +1,501 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio website showcasing projects, skills and contact information.">
-  <title>Alex Morgan | Portfolio</title>
+  <meta name="description" content="Professional developer portfolio showcasing skills, projects, experience and achievements.">
+  <meta name="theme-color" content="#10151f">
+  <title>Your Name | Developer Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="logo" href="#home">AM<span>.</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
-      </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
-        <h1>Building digital<br><span>experiences</span><br>that matter.</h1>
-        <p class="hero-text">Hi, I'm <strong>Alex Morgan</strong> — a developer who enjoys turning thoughtful ideas into useful, beautiful digital products.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button button-ghost" href="#contact">Get in touch</a>
+<header class="site-header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="logo" href="#home">YN<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO SECTION -->
+  <section class="hero container" id="home">
+
+    <div class="hero-copy">
+      <p class="eyebrow">
+        <span class="status-dot"></span>
+        WELCOME TO MY PORTFOLIO
+      </p>
+
+      <h1>
+        Turning ideas into
+        <span>digital solutions.</span>
+      </h1>
+
+      <p class="hero-text">
+        Hi, I'm <strong>Your Name</strong> — a passionate developer
+        interested in web development, cloud computing, technology
+        and building solutions that make a difference.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-primary" href="#projects">
+          Explore My Projects <span>↗</span>
+        </a>
+
+        <a class="button button-ghost" href="#contact">
+          Contact Me
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <span>📍 Your Location</span>
+        <span>✦ Always Learning</span>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-label="Developer portfolio illustration">
+      <div class="art-glow"></div>
+      <div class="art-card card-back"></div>
+
+      <div class="art-card card-front">
+        <div class="card-top">
+          <span>DEVELOPER / CREATOR</span>
+          <span>2026</span>
         </div>
-        <div class="hero-meta"><span>📍 Based in Your City</span><span>✦ Open to remote work</span></div>
-      </div>
-      <div class="hero-art" aria-label="Abstract portfolio illustration">
-        <div class="art-glow"></div><div class="art-card card-back"></div>
-        <div class="art-card card-front">
-          <div class="card-top"><span>CREATIVE / TECH</span><span>2026</span></div>
-          <div class="orb"><span>✳</span></div>
-          <div class="art-name">Ideas into<br><em>impact.</em></div>
-          <div class="art-bottom"><span>DESIGN</span><span>DEVELOP</span><span>DELIVER</span></div>
+
+        <div class="orb"><span>✳</span></div>
+
+        <div class="art-name">
+          Think.<br>
+          <em>Create.</em><br>
+          Innovate.
         </div>
-        <div class="floating-tag tag-one">✦ Curious mind</div>
-        <div class="floating-tag tag-two">Code with purpose ↗</div>
+
+        <div class="art-bottom">
+          <span>DESIGN</span>
+          <span>DEVELOP</span>
+          <span>DEPLOY</span>
+        </div>
       </div>
-    </section>
 
-    <section class="intro-strip"><div class="container strip-inner"><span>DEVELOPMENT</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>CREATIVE THINKING</span><b>✳</b><span>CONTINUOUS LEARNING</span></div></section>
+      <div class="floating-tag tag-one">✦ Creative Thinker</div>
+      <div class="floating-tag tag-two">Building the Future ↗</div>
+    </div>
 
-    <section class="section container" id="about">
-      <div class="section-label">01 / ABOUT ME</div>
-      <div class="about-grid">
-        <h2>Curiosity drives<br>my <span>craft.</span></h2>
-        <div><p class="lead">I believe great work lives at the intersection of clear thinking, useful technology, and a little creativity.</p><p class="muted">I enjoy learning new tools, collaborating with people, and solving real-world problems. This portfolio is a starting point — replace this paragraph with your own story, education, experience, and goals.</p><a class="text-link" href="#contact">More about me <span>↗</span></a></div>
+  </section>
+
+  <!-- INTRODUCTION STRIP -->
+  <section class="intro-strip">
+    <div class="container strip-inner">
+      <span>WEB DEVELOPMENT</span>
+      <b>✳</b>
+      <span>CLOUD COMPUTING</span>
+      <b>✳</b>
+      <span>PROBLEM SOLVING</span>
+      <b>✳</b>
+      <span>INNOVATION</span>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section container" id="about">
+
+    <div class="section-label">01 / ABOUT ME</div>
+
+    <div class="about-grid">
+
+      <h2>
+        Technology meets
+        <span>creativity.</span>
+      </h2>
+
+      <div>
+        <p class="lead">
+          I enjoy exploring technology, developing applications
+          and transforming ideas into meaningful digital experiences.
+        </p>
+
+        <p class="muted">
+          My interests include software development, cloud technologies,
+          artificial intelligence and data-driven solutions.
+          I believe in continuous learning, teamwork and solving
+          real-world problems through technology.
+        </p>
+
+        <p class="muted">
+          My goal is to become a skilled technology professional,
+          contribute to innovative projects and continue growing
+          through practical experience.
+        </p>
+
+        <a class="text-link" href="#contact">
+          Let's connect <span>↗</span>
+        </a>
       </div>
-    </section>
 
-    <section class="section section-tint" id="skills"><div class="container">
-      <div class="section-label">02 / WHAT I DO</div><div class="section-heading"><h2>Skills & <span>toolkit.</span></h2><p class="muted">A growing set of tools I use to bring ideas to life.</p></div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="section section-tint" id="skills">
+    <div class="container">
+
+      <div class="section-label">02 / MY EXPERTISE</div>
+
+      <div class="section-heading">
+        <h2>Skills & <span>technologies.</span></h2>
+        <p class="muted">
+          Technologies and tools I work with and continue to explore.
+        </p>
+      </div>
+
       <div class="skills-grid">
-        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Development</h3><p>Building responsive websites and practical applications.</p><div class="pills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span></div></article>
-        <article class="skill-card"><div class="skill-icon">◈</div><h3>Cloud & Tools</h3><p>Learning to deploy, automate, and manage modern applications.</p><div class="pills"><span>AWS</span><span>Git</span><span>GitHub</span><span>Linux</span></div></article>
-        <article class="skill-card"><div class="skill-icon">✳</div><h3>Creative Thinking</h3><p>Breaking down challenges and shaping clear user experiences.</p><div class="pills"><span>Problem solving</span><span>Research</span><span>Teamwork</span></div></article>
-      </div>
-    </div></section>
 
-    <section class="section container" id="projects">
-      <div class="section-label">03 / SELECTED WORK</div><div class="section-heading"><h2>Things I've <span>made.</span></h2><p class="muted">A few example projects. Replace these with your own work.</p></div>
-      <div class="projects-grid">
-        <article class="project-card"><div class="project-visual visual-one"><span class="visual-label">01 — WEB</span><div class="mock-window"><div class="mock-dots">● ● ●</div><div class="mock-lines"><i></i><i></i><i></i></div><div class="mock-circle"></div></div></div><div class="project-info"><div><h3>Personal Portfolio</h3><p>A clean, responsive space to present a personal brand and work.</p></div><span class="project-arrow">↗</span></div><div class="project-tags">HTML · CSS · JavaScript</div></article>
-        <article class="project-card"><div class="project-visual visual-two"><span class="visual-label">02 — CLOUD</span><div class="cloud-shape">☁<small>DEPLOY</small></div><div class="cloud-line"></div></div><div class="project-info"><div><h3>Cloud Deployment</h3><p>A sample CI/CD workflow using GitHub and AWS services.</p></div><span class="project-arrow">↗</span></div><div class="project-tags">AWS · EC2 · CodePipeline</div></article>
-        <article class="project-card"><div class="project-visual visual-three"><span class="visual-label">03 — DATA</span><div class="chart"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="project-info"><div><h3>Data Insights</h3><p>A sample analytics project focused on turning data into insight.</p></div><span class="project-arrow">↗</span></div><div class="project-tags">Python · Pandas · Visualization</div></article>
-      </div>
-    </section>
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>Web Development</h3>
+          <p>Creating responsive and user-friendly websites.</p>
+          <div class="pills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Responsive Design</span>
+          </div>
+        </article>
 
-    <section class="contact-section" id="contact"><div class="container contact-inner"><div><div class="section-label">04 / GET IN TOUCH</div><h2>Have a good idea?<br><span>Let's build it.</span></h2><p>I'm always happy to connect, exchange ideas, or explore an opportunity.</p></div><div class="contact-links"><a href="mailto:hello@example.com">hello@example.com <span>↗</span></a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div></div></section>
-  </main>
-  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">AM<span>.</span></a><p>Designed with curiosity. Built with care.</p><p>© <span id="year"></span> Alex Morgan</p></div></footer>
-  <script src="script.js"></script>
+        <article class="skill-card">
+          <div class="skill-icon">◈</div>
+          <h3>Programming</h3>
+          <p>Developing programming solutions and applications.</p>
+          <div class="pills">
+            <span>Python</span>
+            <span>Dart</span>
+            <span>Flutter</span>
+            <span>OOP</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">☁</div>
+          <h3>Cloud Computing</h3>
+          <p>Learning cloud infrastructure and deployment workflows.</p>
+          <div class="pills">
+            <span>AWS</span>
+            <span>S3</span>
+            <span>Amplify</span>
+            <span>EC2</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">▤</div>
+          <h3>Data & Analytics</h3>
+          <p>Exploring datasets and extracting useful information.</p>
+          <div class="pills">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>Power BI</span>
+            <span>Data Visualization</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">⚙</div>
+          <h3>Development Tools</h3>
+          <p>Using modern tools for development and collaboration.</p>
+          <div class="pills">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+            <span>Linux</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">✳</div>
+          <h3>Professional Skills</h3>
+          <p>Combining technical knowledge with creative thinking.</p>
+          <div class="pills">
+            <span>Teamwork</span>
+            <span>Communication</span>
+            <span>Research</span>
+            <span>Problem Solving</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section class="section container" id="experience">
+
+    <div class="section-label">03 / MY JOURNEY</div>
+
+    <div class="section-heading">
+      <h2>Experience & <span>education.</span></h2>
+      <p class="muted">
+        My learning journey, academic background and professional growth.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+
+      <article class="skill-card">
+        <div class="skill-icon">💼</div>
+        <h3>Internship Experience</h3>
+        <p>
+          Working on practical technology projects, learning
+          development workflows and gaining professional experience.
+        </p>
+        <div class="pills">
+          <span>Internship</span>
+          <span>Practical Learning</span>
+          <span>Teamwork</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-icon">🎓</div>
+        <h3>Academic Journey</h3>
+        <p>
+          Studying computer science and developing knowledge
+          in programming, databases, networking and software systems.
+        </p>
+        <div class="pills">
+          <span>Computer Science</span>
+          <span>Programming</span>
+          <span>Technology</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-icon">🚀</div>
+        <h3>Continuous Learning</h3>
+        <p>
+          Exploring new technologies, completing practical labs
+          and building projects to improve my technical abilities.
+        </p>
+        <div class="pills">
+          <span>AWS</span>
+          <span>Flutter</span>
+          <span>AI</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section container" id="projects">
+
+    <div class="section-label">04 / MY PROJECTS</div>
+
+    <div class="section-heading">
+      <h2>Ideas brought to <span>life.</span></h2>
+      <p class="muted">
+        A selection of projects and technical work.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-visual visual-one">
+          <span class="visual-label">01 — WEB DEVELOPMENT</span>
+          <div class="mock-window">
+            <div class="mock-dots">● ● ●</div>
+            <div class="mock-lines">
+              <i></i><i></i><i></i>
+            </div>
+            <div class="mock-circle"></div>
+          </div>
+        </div>
+
+        <div class="project-info">
+          <div>
+            <h3>Personal Portfolio</h3>
+            <p>
+              A modern responsive portfolio website showcasing
+              skills, projects and professional information.
+            </p>
+          </div>
+          <span class="project-arrow">↗</span>
+        </div>
+
+        <div class="project-tags">HTML · CSS · JavaScript</div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-visual visual-two">
+          <span class="visual-label">02 — CLOUD COMPUTING</span>
+          <div class="cloud-shape">
+            ☁<small>DEPLOY</small>
+          </div>
+          <div class="cloud-line"></div>
+        </div>
+
+        <div class="project-info">
+          <div>
+            <h3>AWS Cloud Deployment</h3>
+            <p>
+              A cloud deployment project exploring website hosting,
+              cloud infrastructure and deployment workflows.
+            </p>
+          </div>
+          <span class="project-arrow">↗</span>
+        </div>
+
+        <div class="project-tags">AWS · S3 · Amplify · GitHub</div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-visual visual-three">
+          <span class="visual-label">03 — DATA ANALYTICS</span>
+          <div class="chart">
+            <i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+
+        <div class="project-info">
+          <div>
+            <h3>Data Analysis</h3>
+            <p>
+              An analytical project involving data cleaning,
+              exploration, visualization and reporting.
+            </p>
+          </div>
+          <span class="project-arrow">↗</span>
+        </div>
+
+        <div class="project-tags">Python · Pandas · Power BI</div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="section section-tint" id="services">
+    <div class="container">
+
+      <div class="section-label">05 / WHAT I CAN DO</div>
+
+      <div class="section-heading">
+        <h2>Services & <span>interests.</span></h2>
+        <p class="muted">
+          Areas where I enjoy creating, learning and contributing.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>Website Development</h3>
+          <p>
+            Designing and developing clean, responsive
+            and accessible websites.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">☁</div>
+          <h3>Cloud Deployment</h3>
+          <p>
+            Exploring cloud hosting, application deployment
+            and AWS services.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">📊</div>
+          <h3>Data Analysis</h3>
+          <p>
+            Working with datasets to discover patterns
+            and communicate useful insights.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+
+    <div class="container contact-inner">
+
+      <div>
+        <div class="section-label">06 / GET IN TOUCH</div>
+
+        <h2>
+          Let's create<br>
+          <span>something great.</span>
+        </h2>
+
+        <p>
+          Have a project, opportunity or interesting idea?
+          I'd love to hear from you. Let's connect and make
+          something meaningful together.
+        </p>
+      </div>
+
+      <div class="contact-links">
+
+        <a href="mailto:your-email@example.com">
+          Email Me <span>↗</span>
+        </a>
+
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+          LinkedIn <span>↗</span>
+        </a>
+
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+          GitHub <span>↗</span>
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="container footer-inner">
+
+    <a class="logo" href="#home">YN<span>.</span></a>
+
+    <p>Designed with creativity. Built with technology.</p>
+
+    <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
